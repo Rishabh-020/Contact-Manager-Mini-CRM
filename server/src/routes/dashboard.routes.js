@@ -4,7 +4,6 @@ const dashboardController = require("../controllers/dashboard.controller");
 const { validateDashboardQuery } = require("../validators/dashboard.validator");
 
 const router = express.Router();
-
 router.use(requireLogin);
 
 router.get("/stats", validateDashboardQuery, dashboardController.getStats);
