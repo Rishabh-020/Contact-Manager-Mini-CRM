@@ -12,7 +12,6 @@ async function getDashboardStats(userId) {
     ContactList.find({ userId: uId }),
     Interaction.find({ userId: uId }),
   ]);
-
   const activeContacts = allContacts.filter((c) => !c.isDeleted);
   const deletedContacts = allContacts.filter((c) => c.isDeleted);
   const favoriteContacts = activeContacts.filter((c) => c.isFavorite);
