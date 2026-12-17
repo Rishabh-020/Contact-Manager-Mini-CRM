@@ -14,6 +14,8 @@ if (!process.env.CLIENT_ORIGIN) {
   process.exit(1);
 }
 
+
+
 const app = require("./app");
 const { connectDB } = require("./config/db");
 const { ensureAdminAccount } = require("./services/auth.service");
